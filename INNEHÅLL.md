@@ -72,6 +72,7 @@
 - [59 § · Ikraftträdande av internationella fördrag](paragraf-059.md)
 - [10 kap. · Särskilda stadganden](övrigt/10-kap.md)
 - [60 § · Lagenligheten av landskapsförordningar samt behörighetskonflikter](paragraf-060.md)
+- [60 a § · Sekretess](paragraf-060a.md)
 - [61 § · Statens mark och byggnader](paragraf-061.md)
 - [62 § · Meningsskiljaktighet i vissa fall](paragraf-062.md)
 - [63 § · Landskapets rätt till arv](paragraf-063.md)
@@ -92,3 +93,4 @@
 - [77 § · Ordinarie finansiell utjämning, extraordinarie anslag och ändring av avräkningsgrunden](paragraf-077.md)
 - [78 § · Mark, byggnader och anläggningar](paragraf-078.md)
 - [79 § · Lös egendom](paragraf-079.md)
+- [Denna lag träder i kraft den 1 januari 1995.](övrigt/ikraftträdande-1556-1994.md)
