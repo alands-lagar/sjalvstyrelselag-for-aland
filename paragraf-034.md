@@ -1,6 +1,6 @@
 ## 34 § · Beslutsfattande och föredragning
 
-I ärenden som gäller landskapets självstyrelse fattar republikens president beslut på det sätt som stadgas i 34 § regeringsformen.
+I ärenden som gäller landskapets självstyrelse fattar republikens president beslut på det sätt som anges i 58 § grundlagen.
 
 Ärenden som gäller självstyrelsen föredras i statsrådet från justitieministeriet. Ärenden som gäller landskapets ekonomi föredras dock från finansministeriet.
 
