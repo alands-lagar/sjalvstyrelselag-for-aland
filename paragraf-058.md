@@ -1,5 +1,5 @@
-## 58 § · Förhandlingar om internationella fördrag
+## 58 § · Förhandlingar om internationella förpliktelser
 
-Landskapsstyrelsen kan hos behörig myndighet göra framställning om förhandlingar om fördrag med en främmande makt.
+Landskapsregeringen kan hos behörig myndighet göra framställning om förhandlingar om fördrag och andra internationella förpliktelser.
 
-Landskapsstyrelsen skall underrättas om förhandlingar om ingående av fördrag med en främmande makt i fråga om angelägenheter som faller inom landskapets behörighet. Gäller sådana förhandlingar angelägenheter som annars kan ha särskild betydelse för landskapet, skall landskapsstyrelsen underrättas, om detta lämpligen kan ske. Landskapsstyrelsen skall, om särskilda skäl finns, ges tillfälle att delta i förhandlingar som avses här.
+Landskapsregeringen skall underrättas om förhandlingar angående fördrag och andra internationella förpliktelser i fråga om angelägenheter som faller inom landskapets behörighet. Gäller sådana förhandlingar angelägenheter som annars kan ha särskild betydelse för landskapet, skall landskapsregeringen underrättas, om detta lämpligen kan ske. Landskapsregeringen skall, om särskilda skäl finns, ges tillfälle att delta i förhandlingar som avses här.

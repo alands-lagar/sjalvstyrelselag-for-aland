@@ -1,1 +1,1 @@
-## 9 kap. · Internationella fördrag
+## 9 kap. · Internationella förpliktelser

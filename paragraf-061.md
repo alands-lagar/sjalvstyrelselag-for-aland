@@ -4,6 +4,6 @@ Behöver staten mark i landskapet för egentlig statsförvaltning, skall landska
 
 Om sådan mark som avses i 1 mom. inte längre behövs för egentlig statsförvaltning, övergår statens rätt till landskapet, varvid byggnader och anläggningar som blivit obehövliga tillfaller landskapet om de inte flyttas bort.
 
-Om tillhandahållande av mark enligt 1 mom. och om övertagande av mark och annan egendom enligt 2 mom. skall respektive ministerium och landskapsstyrelsen överenskomma.
+Om tillhandahållande av mark enligt 1 mom. och om övertagande av mark och annan egendom enligt 2 mom. skall respektive ministerium och landskapsregeringen överenskomma.
 
 Vid inlösen av fast egendom för statens behov tillämpas rikets lag.

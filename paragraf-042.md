@@ -1,5 +1,5 @@
 ## 42 § · Statsanställdas språkkunskap
 
-Angående den språkkunskap som krävs för statsanställda i landskapet stadgas med landskapsstyrelsens samtycke genom förordning.
+Bestämmelser om den språkkunskap som krävs för statsanställda i landskapet utfärdas med landskapsregeringens samtycke genom förordning av statsrådet.
 
 Staten skall anordna utbildning på svenska för sina anställda i landskapet.

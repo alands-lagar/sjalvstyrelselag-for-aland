@@ -1,3 +1,3 @@
-## 16 § · Landskapsstyrelsen
+## 16 § · Landskapsregeringen
 
-Landskapsstyrelsen utses på det sätt som stadgas i landskapslag.
+Landskapsregeringen utses på det sätt som föreskrivs i landskapslag.

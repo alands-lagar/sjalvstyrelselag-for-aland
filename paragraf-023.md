@@ -6,6 +6,6 @@ Förvaltningen i angelägenheter som har hänförts till landskapets lagstiftnin
 
 2) att insamlandet av statistiska uppgifter för landskapets behov skall ske i samarbete med de riksmyndigheter som saken gäller,
 
-3) att landskapsstyrelsen skall begära utlåtande av behöriga riksmyndigheter innan en åtgärd som gäller en fast fornlämning vidtas,
+3) att landskapsregeringen skall begära utlåtande av behöriga riksmyndigheter innan en åtgärd som gäller en fast fornlämning vidtas,
 
-4) att landskapsstyrelsen skall begära utlåtande av riksarkivet innan beslut fattas om utgallring av handlingar ur landskapsmyndigheternas eller de kommunala och kyrkliga myndigheternas arkiv i landskapet.
+4) att landskapsregeringen skall begära utlåtande av riksarkivet innan beslut fattas om utgallring av handlingar ur landskapsmyndigheternas eller de kommunala och kyrkliga myndigheternas arkiv i landskapet.

@@ -2,13 +2,13 @@
 
 Riket har lagstiftningsbehörighet i fråga om
 
-1) stiftande, ändring, förklaring och upphävande av grundlag samt avvikelse från grundlag,
+1) stiftande, ändring och upphävande av grundlag samt avvikelse från grundlag,
 
 2) rätt att vistas i landet, att välja boningsort och att färdas från en ort till en annan, utövande av yttrande-, förenings- och församlingsfriheten, brev-, telegraf- och telefonhemligheten,
 
 3) statsmyndigheternas organisation och verksamhet,
 
-4) förhållandet till utländska makter med beaktande av stadgandena i 9 kap.,
+4) förhållandet till utländska makter med beaktande av bestämmelserna i 9 och 9 a kap.,
 
 5) rikets flagga och vapen samt deras användning med de undantag som nämns i 18 § 3 punkten,
 
@@ -36,7 +36,7 @@ Riket har lagstiftningsbehörighet i fråga om
 
 17) mineralfyndigheter och gruvdrift med de undantag som stadgas i 18 § 19 punkten,
 
-18) kärnkraft, dock så att byggande, innehav och användning av anläggningar för utvinnande av kärnkraft eller hantering eller förvaring av material i anslutning härtill får ske i landskapet endast med landskapsstyrelsens samtycke,
+18) kärnkraft, dock så att byggande, innehav och användning av anläggningar för utvinnande av kärnkraft eller hantering eller förvaring av material i anslutning härtill får ske i landskapet endast med landskapsregeringens samtycke,
 
 19) måttenheter, mätredskap och mätmetoder, standardisering,
 
@@ -46,7 +46,7 @@ Riket har lagstiftningsbehörighet i fråga om
 
 22) straffrätt med undantag av vad som stadgas i 18 § 25 punkten,
 
-23) rättskipning med beaktande av vad som stadgas i 25 och 26 §§; förundersökning, verkställighet av domar och straff samt utlämning för brott,
+23) rättskipning med beaktande av vad som stadgas i 25 och 26 §; förundersökning, verkställighet av domar och straff samt utlämning för brott,
 
 24) administrativa ingrepp i den personliga friheten,
 
@@ -56,7 +56,7 @@ Riket har lagstiftningsbehörighet i fråga om
 
 27) skjutvapen och skjutförnödenheter,
 
-28) befolkningsskyddet, dock så att beslut om förflyttning av i landskapet bosatta personer till en ort utanför landskapet kan fattas endast med landskapsstyrelsens samtycke,
+28) befolkningsskyddet, dock så att beslut om förflyttning av i landskapet bosatta personer till en ort utanför landskapet kan fattas endast med landskapsregeringens samtycke,
 
 29) smittsamma sjukdomar hos människor, kastrering och sterilisering, avbrytande av havandeskap, konstbefruktning, rättsmedicinska undersökningar,
 
@@ -80,7 +80,7 @@ Riket har lagstiftningsbehörighet i fråga om
 
 39) arkivalier som härrör från statsmyndigheter med beaktande av vad som stadgas i 30 § 17 punkten,
 
-40) televäsendet, dock så att tillstånd att utöva televerksamhet i landskapet får beviljas av en riksmyndighet endast med landskapsstyrelsens samtycke,
+40) televäsendet, dock så att tillstånd att utöva allmän televerksamhet i landskapet får beviljas av en riksmyndighet endast med landskapsregeringens samtycke,
 
 41) andra än i denna paragraf särskilt nämnda privaträttsliga angelägenheter, om de inte direkt hänför sig till ett rättsområde som enligt denna lag hör till landskapets lagstiftningsbehörighet,
 

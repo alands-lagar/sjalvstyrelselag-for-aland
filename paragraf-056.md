@@ -1,6 +1,6 @@
 ## 56 § · Ålandsdelegationens uppgifter
 
-Delegationen ger på begäran utlåtanden till statsrådet och dess ministerier samt till landskapsstyrelsen och domstolar.
+Delegationen ger på begäran utlåtanden till statsrådet och ministerierna samt till landskapsregeringen och domstolar.
 
 Delegationen skall avgöra ärenden som avses i 62 §.
 

@@ -1,6 +1,6 @@
 ## 7 § · Förvärv av hembygdsrätt på ansökan
 
-Hembygdsrätt beviljas av landskapsstyrelsen.
+Hembygdsrätt beviljas av landskapsregeringen.
 
 Hembygdsrätt skall, om inte vägande skäl föranleder avslag, på ansökan beviljas finska medborgare som
 

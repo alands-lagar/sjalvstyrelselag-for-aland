@@ -2,9 +2,11 @@
 
 Landskapet har lagstiftningsbehörighet i fråga om
 
-1) lagtingets organisation och uppgifter samt val av lagtingets ledamöter; landskapsstyrelsen och under denna lydande myndigheter och inrättningar,
+1) lagtingets organisation och uppgifter samt val av lagtingets ledamöter; landskapsregeringen och under denna lydande myndigheter och inrättningar,
 
 2) landskapets tjänstemän, tjänstekollektivavtal för landskapets anställda, disciplinär bestraffning av landskapets tjänstemän,
+
+2 a) arbetspensionsskydd för landskapets anställda och för förtroendevalda inom landskapsförvaltningen samt för rektorer, lärare och timlärare vid grundskolor i landskapet,
 
 3) landskapets flagga och vapen och deras användning i landskapet, användningen av landskapets flagga på landskapets fartyg samt på handelsfartyg och fiske-, fritids- och därmed jämförbara farkoster som har hemort i landskapet, dock så att statliga ämbetsverks och inrättningars samt enskildas rätt att använda rikets flagga inte får inskränkas,
 
@@ -28,13 +30,13 @@ Landskapet har lagstiftningsbehörighet i fråga om
 
 13) socialvård; tillstånd till utskänkning av alkoholdrycker,
 
-14) undervisning, kultur, idrott, ungdomsarbete; arkiv-, biblioteks- och museiväsendet med det undantag som stadgas i 27 § 39 punkten,
+14) undervisning, läroavtal, kultur, idrott, ungdomsarbete; arkiv-, biblioteks- och museiväsendet med det undantag som stadgas i 27 § 39 punkten,
 
 15) jord- och skogsbruk; styrning av lantbruksproduktionen, dock så att förhandlingar skall föras med de statsmyndigheter saken gäller innan lagstiftningsåtgärder angående styrning av lantbruksproduktionen vidtas,
 
 16) jakt och fiske, registrering av fiskefartyg, styrning av fiskerinäringen,
 
-17) djurskydd och veterinärväsendet med de undantag som stadgas i 27 § 31-33 punkten,
+17) djurskydd och veterinärväsendet med de undantag som stadgas i 27 § 31–33 punkten,
 
 18) tillvaratagande av jordbruksmarks, skogsmarks och fiskevattens produktionsförmåga; skyldighet att i sådant syfte mot full ersättning i någon annans besittning för viss tid upplåta jordbruksmark och fiskevatten som är outnyttjade eller endast delvis utnyttjade,
 
@@ -44,7 +46,7 @@ Landskapet har lagstiftningsbehörighet i fråga om
 
 21) vägar och kanaler, vägtrafik, spårbunden trafik, båttrafik, farleder för den lokala sjötrafiken,
 
-22) näringsverksamhet med beaktande av vad som stadgas i 11 §, 27 § 2, 4, 9, 12-15, 17-19, 26, 27, 29-34, 37 och 40 punkten samt 29 § 1 mom. 3-5 punkten, dock så att även lagtinget har behörighet att vidta åtgärder för att främja sådan näringsverksamhet som avses i de nämnda punkterna,
+22) näringsverksamhet med beaktande av vad som stadgas i 11 §, 27 § 2, 4, 9, 12–15, 17–19, 26, 27, 29–34, 37 och 40 punkten samt 29 § 1 mom. 3–5 punkten, dock så att även lagtinget har behörighet att vidta åtgärder för att främja sådan näringsverksamhet som avses i de nämnda punkterna,
 
 23) främjande av sysselsättningen,
 
