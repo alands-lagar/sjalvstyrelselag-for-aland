@@ -1,6 +1,6 @@
 ## 44 § · Budget
 
-Lagtinget fastställer budget för landskapet. Den innefattar landskapets samtliga inkomster och utgifter. Lagtinget kan i landskapslag besluta om bildande av fonder som inte upptas i budgeten.
+Lagtinget fastställer budget för landskapet. Närmare bestämmelser om landskapets budget fastställs i landskapslag.
 
 När budgeten fastställs skall lagtinget sträva efter att de sociala förmånerna för landskapets befolkning är minst desamma som i riket.
 

@@ -94,3 +94,4 @@
 - [78 § · Mark, byggnader och anläggningar](paragraf-078.md)
 - [79 § · Lös egendom](paragraf-079.md)
 - [Denna lag träder i kraft den 1 januari 1995.](övrigt/ikraftträdande-1556-1994.md)
+- [Denna lag träder i kraft den 1 januari 1997.](övrigt/ikraftträdande-520-1996.md)
