@@ -72,6 +72,7 @@
 - [59 § · Ikraftträdande av internationella förpliktelser](paragraf-059.md)
 - [9 a kap. · Ärenden som gäller Europeiska unionen](övrigt/9a-kap.md)
 - [59 b § · Genomförande av beslut som har fattats inom Europeiska unionen](paragraf-059b.md)
+- [59c §](paragraf-059c.md)
 - [59 d § · Landskapets nationella ansvar](paragraf-059d.md)
 - [59 e § · Europeiska gemenskapens regionkommitté](paragraf-059e.md)
 - [10 kap. · Särskilda stadganden](övrigt/10-kap.md)
@@ -101,3 +102,4 @@
 - [Denna lag träder i kraft den 1 januari 1997.](övrigt/ikraftträdande-520-1996.md)
 - [Denna lag träder i kraft den 1 mars 2000.](övrigt/ikraftträdande-75-2000.md)
 - [ikraftträdande 68/2004](övrigt/ikraftträdande-68-2004.md)
+- [Denna lag träder i kraft den 1 december 2009.](övrigt/ikraftträdande-847-2009.md)
