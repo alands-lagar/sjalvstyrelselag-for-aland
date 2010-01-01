@@ -103,3 +103,4 @@
 - [Denna lag träder i kraft den 1 mars 2000.](övrigt/ikraftträdande-75-2000.md)
 - [ikraftträdande 68/2004](övrigt/ikraftträdande-68-2004.md)
 - [Denna lag träder i kraft den 1 december 2009.](övrigt/ikraftträdande-847-2009.md)
+- [Denna lag träder i kraft den 1 januari 2010.](övrigt/ikraftträdande-1176-2009.md)

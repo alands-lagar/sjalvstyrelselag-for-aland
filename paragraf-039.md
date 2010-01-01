@@ -1,6 +1,6 @@
 ## 39 § · Översättningar
 
-Domstolarna och länsstyrelsen i landskapet skall på begäran av sakägare till sina expeditioner foga en översättning till finska.
+Domstolarna och Statens ämbetsverk på Åland ska på begäran av sakägare till sina expeditioner foga en översättning till finska.
 
 Är en handling som har tillställts en domstol eller någon annan riksmyndighet avfattad på finska, skall myndigheten vid behov se till att handlingen översätts till svenska.
 
