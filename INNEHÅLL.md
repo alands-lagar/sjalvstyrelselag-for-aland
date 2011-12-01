@@ -71,6 +71,7 @@
 - [58 § · Förhandlingar om internationella förpliktelser](paragraf-058.md)
 - [59 § · Ikraftträdande av internationella förpliktelser](paragraf-059.md)
 - [9 a kap. · Ärenden som gäller Europeiska unionen](övrigt/9a-kap.md)
+- [59 a § · Beredning av nationella ställningstaganden](paragraf-059a.md)
 - [59 b § · Genomförande av beslut som har fattats inom Europeiska unionen](paragraf-059b.md)
 - [59c §](paragraf-059c.md)
 - [59 d § · Landskapets nationella ansvar](paragraf-059d.md)
@@ -104,3 +105,4 @@
 - [ikraftträdande 68/2004](övrigt/ikraftträdande-68-2004.md)
 - [Denna lag träder i kraft den 1 december 2009.](övrigt/ikraftträdande-847-2009.md)
 - [Denna lag träder i kraft den 1 januari 2010.](övrigt/ikraftträdande-1176-2009.md)
+- [Denna lag träder i kraft den 1 december 2011.](övrigt/ikraftträdande-1115-2011.md)
