@@ -106,3 +106,4 @@
 - [Denna lag träder i kraft den 1 december 2009.](övrigt/ikraftträdande-847-2009.md)
 - [Denna lag träder i kraft den 1 januari 2010.](övrigt/ikraftträdande-1176-2009.md)
 - [Denna lag träder i kraft den 1 december 2011.](övrigt/ikraftträdande-1115-2011.md)
+- [Denna lag träder i kraft den 1 september 2015.](övrigt/ikraftträdande-1084-2015.md)

@@ -14,36 +14,36 @@ Förvaltningen i angelägenheter som faller inom rikets lagstiftningsbehörighet
 
 6) riksmyndigheterna skall se till att landskapet erhåller frekvenser som behövs för radio- och televisionsutsändningar i landskapet,
 
-7) beviljande av tillstånd för utlänningar eller utländska sammanslutningar att äga och besitta fast egendom i landskapet eller att idka näring där ankommer på landskapsstyrelsen, som innan ett sådant ärende avgörs skall inhämta utlåtande av behörig riksmyndighet,
+7) beviljande av tillstånd för utlänningar eller utländska sammanslutningar att äga och besitta fast egendom i landskapet eller att idka näring där ankommer på landskapsregeringen, som innan ett sådant ärende avgörs skall inhämta utlåtande av behörig riksmyndighet,
 
-8) de uppgifter som enligt lagstiftningen om bekämpande av smittsamma sjukdomar hos människor och husdjur och lagstiftningen om förebyggande av införsel till landet av växtförstörare samt lagstiftningen om framställning och användning av gifter ankommer på en riksmyndighet, skall i landskapet skötas av landskapsstyrelsen eller av någon annan i landskapslag bestämd myndighet,
+8) de uppgifter som enligt lagstiftningen om förebyggande av införsel till landet av växtförstörare samt lagstiftningen om framställning och användning av gifter ankommer på en riksmyndighet, ska i landskapet skötas av landskapsregeringen eller av någon annan myndighet som anges i landskapslag,
 
-9) landskapsstyrelsen avgör huruvida finska, danska, isländska, norska och svenska medborgare som är behöriga att vara verksamma inom hälso- och sjukvården eller veterinärväsendet i ett annat nordiskt land än Finland, efter att ha godkänts i prov som anordnats av landskapsstyrelsen om den lagstiftning på området som gäller i landskapet, kan förklaras behöriga för sådan verksamhet i landskapet,
+9) de uppgifter som enligt lagstiftningen om bekämpande av smittsamma sjukdomar hos människor och husdjur ankommer på en riksmyndighet eller på kommunerna, ska i landskapet skötas av landskapsregeringen eller av någon annan myndighet som anges i landskapslag,
 
-10) de uppgifter som i riket ankommer på konsumentklagonämnden handhas i landskapet av en särskild av landskapsstyrelsen tillsatt nämnd,
+10) de uppgifter som i riket ankommer på konsumentklagonämnden handhas i landskapet av en särskild av landskapsregeringen tillsatt nämnd,
 
-11) de uppgifter som enligt lagstiftningen om konsumentrådgivning ankommer på kommunerna skall i landskapet skötas av landskapsmyndigheterna i enlighet med avtal mellan landskapet och kommunerna,
+11) de uppgifter som enligt lagstiftningen om konsumentrådgivning ankommer på magistraterna ska i landskapet skötas av landskapsmyndigheterna i enlighet med avtal mellan landskapet och staten,
 
-12) nya farleder för handelssjöfarten kan inrättas i landskapet endast med landskapsstyrelsens samtycke med beaktande av vad som stadgas i 62 §,
+12) nya farleder för handelssjöfarten kan inrättas i landskapet endast med landskapsregeringens samtycke med beaktande av vad som bestäms i 62 §,
 
-13) i ärenden som gäller tillstånd att med utländska fartyg idka handelssjöfart i landskapet eller mellan landskapet och det övriga Finland, skall samråd äga rum med landskapsstyrelsen,
+13) i ärenden som gäller tillstånd att med utländska fartyg idka handelssjöfart i landskapet eller mellan landskapet och det övriga Finland, skall samråd äga rum med landskapsregeringen,
 
-14) vid handläggningen av frågor om fartbegränsningar för handelsfartyg i farleder inom landskapet samt i andra frågor om sjötrafiken som har särskild betydelse för landskapet, skall riksmyndigheterna samråda med landskapsstyrelsen,
+14) vid handläggningen av frågor om fartbegränsningar för handelsfartyg i farleder inom landskapet samt i andra frågor om sjötrafiken som har särskild betydelse för landskapet, skall riksmyndigheterna samråda med landskapsregeringen,
 
-15) frågor som gäller rätt att idka intern lufttrafik i landskapet ankommer på landskapsstyrelsen, dock så, att utlåtande av riksmyndigheterna skall inhämtas,
+15) frågor som gäller rätt att idka intern lufttrafik i landskapet ankommer på landskapsregeringen, dock så att utlåtande av riksmyndigheterna skall inhämtas,
 
-16) när en riksmyndighet handlägger sådana frågor rörande lufttrafiken som har särskild betydelse för landskapet, skall samråd äga rum med landskapsstyrelsen,
+16) när en riksmyndighet handlägger sådana frågor rörande lufttrafiken som har särskild betydelse för landskapet, skall samråd äga rum med landskapsregeringen,
 
-17) arkivalier härrörande från statsmyndigheter som är verksamma i landskapet får föras bort från landskapet endast efter samråd med landskapsstyrelsen,
+17) arkivalier härrörande från statsmyndigheter som är verksamma i landskapet får föras bort från landskapet endast efter samråd med landskapsregeringen,
 
-18) beslut av Finlands Bank som kan väntas få särskild betydelse för landskapets näringsliv eller sysselsättningen i landskapet skall om möjligt fattas först efter samråd med landskapsstyrelsen,
+18) beslut av Finlands Bank som kan väntas få särskild betydelse för landskapets näringsliv eller sysselsättningen i landskapet skall om möjligt fattas först efter samråd med landskapsregeringen,
 
-19) landskapsstyrelsen har rätt att jämte statsrådet vara företrädd vid förhandlingar med producenternas centralorganisationer om inkomsten för lantbrukare och fiskare och om styrningen av lantbruksproduktionen och fiskerinäringen,
+19) landskapsregeringen har rätt att jämte statsrådet vara företrädd vid förhandlingar med producenternas centralorganisationer om inkomsten för lantbrukare och fiskare och om styrningen av lantbruksproduktionen och fiskerinäringen,
 
-20) innan beslut fattas om sådana ändringar i importskyddet för lantbruks- och fiskeriprodukter som särskilt kan beröra lantbruksproduktionen och fiskerinäringen i landskapet, skall landskapsstyrelsen höras,
+20) innan beslut fattas om sådana ändringar i importskyddet för lantbruks- och fiskeriprodukter som särskilt kan beröra lantbruksproduktionen och fiskerinäringen i landskapet, skall landskapsregeringen höras,
 
-21) utlåtande av landskapsstyrelsen skall inhämtas innan tillstånd beviljas till utövande av tillståndspliktig näring, om beviljandet ankommer på en riksmyndighet,
+21) utlåtande av landskapsregeringen skall inhämtas innan tillstånd beviljas till utövande av tillståndspliktig näring, om beviljandet ankommer på en riksmyndighet,
 
-22) innan beslut fattas om indragning av en inrättning eller ett fast arbetsställe vid statens lokalförvaltning i landskapet skall landskapsstyrelsen höras,
+22) innan beslut fattas om indragning av en inrättning eller ett fast arbetsställe vid statens lokalförvaltning i landskapet skall landskapsregeringen höras,
 
 23) insamlande av statistiska uppgifter om Åland för rikets behov skall ske i samarbete med respektive myndigheter i landskapet.
