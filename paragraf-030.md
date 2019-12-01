@@ -22,7 +22,7 @@ Förvaltningen i angelägenheter som faller inom rikets lagstiftningsbehörighet
 
 10) de uppgifter som i riket ankommer på konsumentklagonämnden handhas i landskapet av en särskild av landskapsregeringen tillsatt nämnd,
 
-11) de uppgifter som enligt lagstiftningen om konsumentrådgivning ankommer på magistraterna ska i landskapet skötas av landskapsmyndigheterna i enlighet med avtal mellan landskapet och staten,
+11) de uppgifter som enligt lagstiftningen om konsumentrådgivning ankommer på Konkurrens- och konsumentverket ska i landskapet skötas av landskapsmyndigheterna i enlighet med avtal mellan landskapet och staten;
 
 12) nya farleder för handelssjöfarten kan inrättas i landskapet endast med landskapsregeringens samtycke med beaktande av vad som bestäms i 62 §,
 
