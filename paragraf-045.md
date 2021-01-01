@@ -1,5 +1,3 @@
-## 45 § · Avräkning
+## 45 § · Årliga återföringar till landskapet Åland
 
-För att täcka utgifterna för självstyrelsen tillförs landskapet årligen av statsmedel ett belopp som fastställs vid en särskild avräkning (avräkningsbeloppet).
-
-Avräkningen verkställs årligen i efterhand för varje kalenderår. På avräkningsbeloppet betalas ett årligt förskott.
+För att täcka utgifterna för självstyrelsen återförs till landskapet Åland årligen av statsmedel ett belopp enligt 46 § som fastställs vid en särskild avräkning (avräkningsbeloppet) samt en skatteavräkning enligt vad som föreskrivs i 49 §.

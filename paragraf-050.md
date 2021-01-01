@@ -1,3 +1,3 @@
-## 50 § · Upptagande av lån
+## 50 § · Extra anslag
 
-För landskapets behov kan upptas obligationslån och andra lån.
+På framställning av lagtinget kan extra anslag beviljas för osedvanligt stora engångsutgifter som inte rimligen kan finansieras med budgeten för landskapet Åland. Extra anslag kan beviljas endast för uppgifter som faller inom landskapets lagstiftningsbehörighet. Framställning om extra anslag görs hos Ålandsdelegationen.

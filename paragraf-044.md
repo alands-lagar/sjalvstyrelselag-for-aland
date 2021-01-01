@@ -1,7 +1,7 @@
-## 44 § · Budget
+## 44 § · Ekonomisk självstyrelse
 
-Lagtinget fastställer budget för landskapet. Närmare bestämmelser om landskapets budget fastställs i landskapslag.
+Landskapet Åland har ekonomisk självstyrelse på det sätt som anges i denna lag.
 
-När budgeten fastställs skall lagtinget sträva efter att de sociala förmånerna för landskapets befolkning är minst desamma som i riket.
+Lagtinget antar budget för landskapet Åland. Närmare bestämmelser om landskapets budget utfärdas genom landskapslag.
 
-Om lagtingets rätt att lagstifta om skatter samt om grunderna för avgifter som uppbärs inom landskapsförvaltningen stadgas i 18 § 5 punkten.
+Landskapet Åland kan uppta lån samt emittera obligationslån för självstyrelsens behov.
